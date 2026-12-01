@@ -27,7 +27,7 @@ export const PORTFOLIO_PROFILE = {
   heroDescription:
     'A Computer Science Engineering student passionate about technology, innovation, and building meaningful solutions.',
   availabilityText: 'Open to Internship Opportunities',
-  profileImage: '/assets/aistudio/image_60fcf864.jpeg',
+  profileImage: '/assets/aistudio/image_1b003eee.png',
   profileAlt: 'Chinmayee H. — Computer Science Engineering Student',
   email: 'chinmayee20070@gmail.com',
   githubUsername: 'chinmayee2007',

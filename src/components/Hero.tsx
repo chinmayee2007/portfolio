@@ -95,14 +95,14 @@ export default function Hero({ onOpenResume }: HeroProps) {
 
           {/* Right Column: Portrait Image */}
           <div className="lg:col-span-5 order-1 lg:order-2 flex flex-col items-center lg:items-end">
-            <div className="w-full max-w-[360px] lg:max-w-[400px] aspect-[3/4] rounded-2xl border border-[#C9BFB0] bg-[#F0ECE4] overflow-hidden relative">
+            <div className="w-full max-w-[360px] lg:max-w-[400px] aspect-[4/5] rounded-2xl border border-[#C9BFB0] bg-[#F0ECE4] overflow-hidden relative">
               {!imgError ? (
                 <img
                   src={PORTFOLIO_PROFILE.profileImage}
                   alt={PORTFOLIO_PROFILE.profileAlt}
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}
-                  className="w-full h-full object-cover object-[center_15%] block"
+                  className="w-full h-full object-cover object-[center_20%] block"
                 />
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-[#F0ECE4] to-[#E5DED3]">
