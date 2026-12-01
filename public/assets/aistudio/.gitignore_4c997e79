@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node (if added later)
+node_modules/
+
+# Resume placeholder note (keep the actual PDF if added)
+assets/README.txt

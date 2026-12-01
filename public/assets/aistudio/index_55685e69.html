@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chinmayee H. — Computer Science & Engineering student at PESITM, VTU. Aspiring software developer passionate about AI, ML and full-stack development." />
+  <meta name="keywords" content="Chinmayee H, Computer Science, Portfolio, Software Developer, VTU, PESITM, Shivamogga" />
+  <meta name="author" content="Chinmayee H." />
+  <meta property="og:title" content="Chinmayee H. | Portfolio" />
+  <meta property="og:description" content="Computer Science Engineering Student | Aspiring Software Developer" />
+  <meta property="og:type" content="website" />
+  <title>Chinmayee H. | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="Chinmayee H. — Home">CHINMAYEE.</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"       class="nav-link">Home</a></li>
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#education"  class="nav-link">Education</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#projects"   class="nav-link">Projects</a></li>
+        <li><a href="#hackathons" class="nav-link">Hackathons</a></li>
+        <li><a href="#resume"     class="nav-link">Resume</a></li>
+        <li><a href="#github"     class="nav-link">GitHub</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="hbar"></span>
+        <span class="hbar"></span>
+        <span class="hbar"></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="home" aria-label="Introduction">
+    <div class="hero-inner">
+
+      <!-- Left — text content -->
+      <div class="hero-text">
+        <span class="hero-eyebrow fade-up">Hello, I'm Chinmayee H.</span>
+        <h1 class="hero-heading fade-up delay-1">
+          Aspiring<br><em>Software Developer</em>
+        </h1>
+        <p class="hero-desc fade-up delay-2">
+          A Computer Science Engineering student passionate about technology,
+          innovation, and building meaningful solutions.
+        </p>
+        <div class="hero-actions fade-up delay-3">
+          <a href="#projects" class="btn btn-dark">
+            Explore My Work
+          </a>
+          <a href="assets/Chinmayee_Resume.pdf" class="btn btn-line" id="resumeDownloadBtn" target="_blank" rel="noopener">
+            <i class="fas fa-file-arrow-down"></i> Download Resume
+          </a>
+        </div>
+        <div class="hero-socials fade-up delay-4">
+          <a href="https://github.com/chinmayee2007" target="_blank" rel="noopener" class="social-pill" aria-label="GitHub profile">
+            <i class="fab fa-github"></i><span>GitHub</span>
+          </a>
+          <a href="https://linkedin.com/in/chinmayee-h-096173387" target="_blank" rel="noopener" class="social-pill" aria-label="LinkedIn profile">
+            <i class="fab fa-linkedin-in"></i><span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right — profile photo -->
+      <div class="hero-photo fade-up delay-2">
+        <div class="photo-frame">
+          <img
+            src="assets/profile.jpeg"
+            alt="Chinmayee H. — Computer Science Engineering Student"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-availability">
+          <span class="avail-dot"></span>
+          <span>Open to Internship Opportunities</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="hero-scroll" aria-label="Scroll to About section">
+      <span class="scroll-label">Scroll</span>
+      <i class="fas fa-arrow-down"></i>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <section class="section" id="about" aria-label="About Me">
+    <div class="container">
+      <div class="section-label reveal">About Me</div>
+      <div class="about-grid">
+
+        <!-- Left: editorial heading -->
+        <div class="about-heading reveal">
+          <h2 class="sec-heading">A developer<br><em>in the making.</em></h2>
+          <div class="about-quote reveal delay-2">
+            <span class="quote-mark">"</span>
+            <p>Learning every day, building with purpose.</p>
+          </div>
+        </div>
+
+        <!-- Right: body content -->
+        <div class="about-body reveal delay-1">
+          <p class="about-para">
+            I am a second-year Computer Science and Engineering student at
+            <strong>PES Institute of Technology and Management, Shivamogga</strong>,
+            affiliated with <strong>Visvesvaraya Technological University (VTU)</strong>.
+            My academic journey has built a solid foundation in programming, computational
+            thinking, and problem-solving.
+          </p>
+          <p class="about-para">
+            I write code in <strong>C</strong> and <strong>Python</strong>, and I am
+            actively growing my skills in <strong>Java</strong> and
+            <strong>Data Structures &amp; Algorithms</strong>. Beyond the classroom,
+            I enjoy exploring how technology solves real problems — from information
+            accessibility to public health support.
+          </p>
+          <p class="about-para">
+            My interests span <strong>Artificial Intelligence</strong>,
+            <strong>Machine Learning</strong>, <strong>Generative AI</strong>,
+            <strong>Full-Stack Development</strong>, and <strong>Cloud Computing</strong>.
+            I am eager to contribute to meaningful teams, take on internship opportunities,
+            and keep growing as a developer.
+          </p>
+
+          <div class="about-facts">
+            <div class="fact-item">
+              <span class="fact-num">2nd</span>
+              <span class="fact-label">Year of B.E. CSE</span>
+            </div>
+            <div class="fact-divider" aria-hidden="true"></div>
+            <div class="fact-item">
+              <span class="fact-num">2029</span>
+              <span class="fact-label">Expected Graduation</span>
+            </div>
+            <div class="fact-divider" aria-hidden="true"></div>
+            <div class="fact-item">
+              <span class="fact-num">SIH</span>
+              <span class="fact-label">Hackathon Participant</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       EDUCATION
+  ═══════════════════════════════════════ -->
+  <section class="section section-alt" id="education" aria-label="Education">
+    <div class="container">
+      <div class="section-label reveal">Education</div>
+      <h2 class="sec-heading centered reveal delay-1">Academic<br><em>Background</em></h2>
+
+      <div class="edu-wrapper">
+        <div class="edu-card reveal delay-2">
+          <div class="edu-timeline">
+            <span class="edu-year-label">2025</span>
+            <div class="edu-timeline-track">
+              <div class="edu-timeline-dot active"></div>
+              <div class="edu-timeline-line"></div>
+              <div class="edu-timeline-dot"></div>
+            </div>
+            <span class="edu-year-label muted">2029</span>
+          </div>
+
+          <div class="edu-body">
+            <span class="edu-status-pill">Currently Enrolled</span>
+            <h3 class="edu-degree">Bachelor of Engineering</h3>
+            <h4 class="edu-branch">Computer Science &amp; Engineering</h4>
+
+            <div class="edu-meta">
+              <p class="edu-institution">
+                <i class="fas fa-building" aria-hidden="true"></i>
+                PES Institute of Technology and Management, Shivamogga
+              </p>
+              <p class="edu-university">
+                <i class="fas fa-landmark" aria-hidden="true"></i>
+                Visvesvaraya Technological University (VTU)
+              </p>
+            </div>
+
+            <div class="edu-tags" aria-label="Subjects">
+              <span class="etag">Data Structures</span>
+              <span class="etag">Algorithms</span>
+              <span class="etag">Software Engineering</span>
+              <span class="etag">Database Systems</span>
+              <span class="etag">Operating Systems</span>
+              <span class="etag">Computer Networks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════ -->
+  <section class="section" id="skills" aria-label="Technical Skills">
+    <div class="container">
+      <div class="section-label reveal">Skills &amp; Interests</div>
+      <h2 class="sec-heading reveal delay-1">Technical<br><em>Skills</em></h2>
+
+      <div class="skills-layout">
+
+        <!-- Programming Languages -->
+        <div class="skill-group reveal delay-1">
+          <p class="skill-group-label">Programming Languages</p>
+          <div class="skill-item-list">
+
+            <div class="skill-item">
+              <div class="skill-ico sk-c" aria-hidden="true">C</div>
+              <div class="skill-meta">
+                <span class="skill-nm">C</span>
+                <span class="skill-lvl">Foundation Language</span>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-ico sk-py" aria-hidden="true"><i class="fab fa-python"></i></div>
+              <div class="skill-meta">
+                <span class="skill-nm">Python</span>
+                <span class="skill-lvl">Foundation Language</span>
+              </div>
+            </div>
+
+            <div class="skill-item learning">
+              <div class="skill-ico sk-java" aria-hidden="true"><i class="fab fa-java"></i></div>
+              <div class="skill-meta">
+                <span class="skill-nm">Java</span>
+                <span class="skill-lvl badge-learn">Currently Learning</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Core Concepts -->
+        <div class="skill-group reveal delay-2">
+          <p class="skill-group-label">Core Concepts</p>
+          <div class="skill-item-list">
+
+            <div class="skill-item learning">
+              <div class="skill-ico sk-dsa" aria-hidden="true"><i class="fas fa-sitemap"></i></div>
+              <div class="skill-meta">
+                <span class="skill-nm">Data Structures &amp; Algorithms</span>
+                <span class="skill-lvl badge-learn">Currently Learning</span>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-ico sk-oop" aria-hidden="true"><i class="fas fa-cubes"></i></div>
+              <div class="skill-meta">
+                <span class="skill-nm">Object-Oriented Programming</span>
+                <span class="skill-lvl">Familiar</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Areas of Interest -->
+        <div class="skill-group reveal delay-3">
+          <p class="skill-group-label">Areas of Interest</p>
+          <div class="interest-tags-grid">
+            <span class="itag"><i class="fas fa-robot" aria-hidden="true"></i> Artificial Intelligence</span>
+            <span class="itag"><i class="fas fa-chart-line" aria-hidden="true"></i> Machine Learning</span>
+            <span class="itag"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i> Generative AI</span>
+            <span class="itag"><i class="fas fa-layer-group" aria-hidden="true"></i> Full-Stack Development</span>
+            <span class="itag"><i class="fas fa-cloud" aria-hidden="true"></i> Cloud Computing</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PROJECTS
+  ═══════════════════════════════════════ -->
+  <section class="section section-alt" id="projects" aria-label="Projects">
+    <div class="container">
+      <div class="section-label reveal">Selected Work</div>
+      <h2 class="sec-heading reveal delay-1">Projects &amp;<br><em>Builds</em></h2>
+
+      <div class="projects-list">
+
+        <!-- ── Project 1: Academic Scholarship Website ── -->
+        <article class="project-row reveal delay-1" aria-label="Academic Scholarship Information Website project">
+          <div class="project-visual">
+            <div class="project-mockup pj-scholar">
+              <div class="mockup-browser">
+                <div class="browser-bar">
+                  <span class="bdot red"></span>
+                  <span class="bdot amber"></span>
+                  <span class="bdot green"></span>
+                  <span class="burl">academicscholarshipinfo.web.app</span>
+                </div>
+                <div class="browser-content">
+                  <div class="browser-screen-scholar">
+                    <i class="fas fa-graduation-cap pj-icon"></i>
+                    <span class="bs-title">Scholarship Portal</span>
+                    <span class="bs-sub">Find your funding</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <span class="pj-num" aria-hidden="true">01</span>
+            <div class="pj-category-pill">Web Project</div>
+            <h3 class="pj-title">Academic Scholarship Information Website</h3>
+            <p class="pj-desc">
+              An academic information website designed to help students discover
+              scholarship opportunities and access useful application resources
+              and links — all in one organised, easy-to-navigate place.
+            </p>
+            <div class="pj-problem">
+              <span class="pj-problem-label"><i class="fas fa-lightbulb"></i> Problem Solved</span>
+              <p>Students often struggle to find centralised, reliable scholarship information.
+              This project addresses that gap by aggregating resources and links in one accessible location.</p>
+            </div>
+            <div class="pj-tags" aria-label="Technologies">
+              <span class="pjtag">Google Sites</span>
+              <span class="pjtag">Web Development</span>
+              <span class="pjtag">Student Resource</span>
+            </div>
+            <div class="pj-actions">
+              <a href="https://sites.google.com/view/academicscholarshipinfo/home"
+                 target="_blank" rel="noopener"
+                 class="btn btn-dark btn-sm">
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                Live Project
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── Project 2: SIH — Digital Companion for Field Drug Testing ── -->
+        <article class="project-row reveal delay-2" aria-label="Digital Companion for Field Drug Testing project">
+          <div class="project-visual">
+            <div class="project-mockup pj-sih">
+              <div class="mockup-browser">
+                <div class="browser-bar">
+                  <span class="bdot red"></span>
+                  <span class="bdot amber"></span>
+                  <span class="bdot green"></span>
+                  <span class="burl">digital-companion — SIH</span>
+                </div>
+                <div class="browser-content">
+                  <div class="browser-screen-sih">
+                    <i class="fas fa-flask pj-icon"></i>
+                    <span class="bs-title">Field Drug Testing</span>
+                    <span class="bs-sub">Digital Companion</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <span class="pj-num" aria-hidden="true">02</span>
+            <div class="pj-category-pill sih-pill">
+              <i class="fas fa-trophy" aria-hidden="true"></i> Smart India Hackathon
+            </div>
+            <h3 class="pj-title">Digital Companion for Field Drug Testing</h3>
+            <p class="pj-desc">
+              A digital companion concept developed during Smart India Hackathon,
+              aimed at supporting field drug-testing activities through a digitally
+              organised and accessible workflow. The project explores how technology
+              can help field personnel manage testing information and processes
+              more efficiently.
+            </p>
+            <div class="pj-problem">
+              <span class="pj-problem-label"><i class="fas fa-lightbulb"></i> Problem Statement</span>
+              <p>Field drug-testing personnel rely on manual, paper-based processes that can
+              be error-prone and difficult to coordinate. This project proposes a digital
+              solution to streamline information management and improve field workflow.</p>
+            </div>
+            <div class="pj-tags" aria-label="Project context">
+              <span class="pjtag">Smart India Hackathon</span>
+              <span class="pjtag">Team Collaboration</span>
+              <span class="pjtag">Problem-Solving</span>
+              <span class="pjtag ongoing-tag">
+                <i class="fas fa-circle" aria-hidden="true"></i> Ongoing
+              </span>
+            </div>
+            <div class="pj-actions">
+              <a href="https://github.com/chinmayee2007" target="_blank" rel="noopener" class="btn btn-line btn-sm">
+                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HACKATHONS & INNOVATION
+  ═══════════════════════════════════════ -->
+  <section class="section" id="hackathons" aria-label="Hackathons and Innovation">
+    <div class="container">
+      <div class="section-label reveal">Competitions</div>
+      <h2 class="sec-heading reveal delay-1">Hackathons &amp;<br><em>Innovation</em></h2>
+
+      <div class="hackathon-card reveal delay-2">
+
+        <!-- Left: emblem column -->
+        <div class="hack-left">
+          <div class="hack-emblem" aria-hidden="true">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="hack-org-line"></div>
+        </div>
+
+        <!-- Right: content -->
+        <div class="hack-right">
+          <div class="hack-header">
+            <div>
+              <span class="hack-pill">Participant</span>
+              <h3 class="hack-title">Smart India Hackathon <span class="hack-abbr">(SIH)</span></h3>
+              <p class="hack-org">Government of India Initiative · National Level</p>
+            </div>
+            <div class="hack-logo-badge" aria-hidden="true">
+              <i class="fas fa-flag"></i>
+              <span>SIH</span>
+            </div>
+          </div>
+
+          <p class="hack-body">
+            Participated in India's largest national-level hackathon, working in a team
+            to address the problem statement on digital support for field drug-testing
+            activities. The experience provided hands-on exposure to rapid ideation,
+            structured problem decomposition, and collaborative solution development
+            within a time-constrained, competitive environment.
+          </p>
+
+          <div class="hack-project-ref">
+            <span class="hack-project-label">Project</span>
+            <span class="hack-project-name">Digital Companion for Field Drug Testing</span>
+          </div>
+
+          <div class="hack-qualities" role="list" aria-label="Skills demonstrated">
+            <span class="hq" role="listitem"><i class="fas fa-users" aria-hidden="true"></i> Team Collaboration</span>
+            <span class="hq" role="listitem"><i class="fas fa-lightbulb" aria-hidden="true"></i> Idea Development</span>
+            <span class="hq" role="listitem"><i class="fas fa-puzzle-piece" aria-hidden="true"></i> Problem-Solving</span>
+            <span class="hq" role="listitem"><i class="fas fa-comments" aria-hidden="true"></i> Solution Communication</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       RESUME
+  ═══════════════════════════════════════ -->
+  <section class="section section-alt" id="resume" aria-label="Resume">
+    <div class="container">
+      <div class="section-label reveal">Resume</div>
+      <h2 class="sec-heading reveal delay-1">Explore My<br><em>Resume</em></h2>
+
+      <div class="resume-card reveal delay-2">
+
+        <!-- Doc preview -->
+        <div class="resume-preview" aria-hidden="true">
+          <div class="resume-doc">
+            <div class="rdoc-header">
+              <div class="rdoc-name">Chinmayee H.</div>
+              <div class="rdoc-role">CSE Student · PESITM · VTU</div>
+              <div class="rdoc-contact-line">
+                <span class="rdoc-dot"></span>
+                <span class="rdoc-dot"></span>
+                <span class="rdoc-dot"></span>
+              </div>
+            </div>
+            <div class="rdoc-section">
+              <div class="rdoc-sh">Education</div>
+              <div class="rdoc-line w90"></div>
+              <div class="rdoc-line w70"></div>
+            </div>
+            <div class="rdoc-section">
+              <div class="rdoc-sh">Skills</div>
+              <div class="rdoc-line w80"></div>
+              <div class="rdoc-line w60"></div>
+              <div class="rdoc-line w50"></div>
+            </div>
+            <div class="rdoc-section">
+              <div class="rdoc-sh">Projects</div>
+              <div class="rdoc-line w85"></div>
+              <div class="rdoc-line w65"></div>
+              <div class="rdoc-line w40"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resume info + actions -->
+        <div class="resume-info">
+          <h3 class="resume-name">Chinmayee H.</h3>
+          <p class="resume-sub">
+            Computer Science &amp; Engineering Student<br>
+            PES Institute of Technology &amp; Management · VTU
+          </p>
+          <p class="resume-note">
+            My resume covers my academic background, technical skills, hands-on
+            projects, and hackathon experience — a complete picture of my profile
+            as an aspiring software developer.
+          </p>
+          <div class="resume-actions">
+            <!--
+              ╔══════════════════════════════════════════════╗
+              ║  ADD YOUR RESUME                             ║
+              ║  1. Create folder: portfolio/assets/         ║
+              ║  2. Place your PDF:                          ║
+              ║     portfolio/assets/Chinmayee_Resume.pdf    ║
+              ║  3. Both buttons below work automatically.   ║
+              ╚══════════════════════════════════════════════╝
+            -->
+            <a href="assets/Chinmayee_Resume.pdf" target="_blank" rel="noopener"
+               class="btn btn-dark" id="viewResumeBtn">
+              <i class="fas fa-eye" aria-hidden="true"></i> View Resume
+            </a>
+            <a href="assets/Chinmayee_Resume.pdf" download="Chinmayee_H_Resume.pdf"
+               class="btn btn-line" id="downloadResumeBtn">
+              <i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download PDF
+            </a>
+          </div>
+          <p class="resume-file-hint">
+            <i class="fas fa-info-circle" aria-hidden="true"></i>
+            Save your PDF as: <code>portfolio/assets/Chinmayee_Resume.pdf</code>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       GITHUB
+  ═══════════════════════════════════════ -->
+  <section class="section" id="github" aria-label="GitHub Profile">
+    <div class="container">
+      <div class="section-label reveal">Open Source</div>
+      <h2 class="sec-heading reveal delay-1">GitHub &amp;<br><em>Repositories</em></h2>
+
+      <!-- Profile banner -->
+      <div class="gh-banner reveal delay-2">
+        <div class="gh-banner-info">
+          <div class="gh-avatar-wrap" aria-hidden="true">
+            <i class="fab fa-github gh-big-icon"></i>
+          </div>
+          <div class="gh-text">
+            <span class="gh-at">@chinmayee2007</span>
+            <h3 class="gh-name">Chinmayee H.</h3>
+            <p class="gh-bio">
+              Explore my coding journey, projects, repositories and contributions.
+            </p>
+            <div class="gh-stats-row" id="githubStats" aria-live="polite">
+              <div class="gh-stat">
+                <strong id="ghRepoCount" aria-label="Public repositories">—</strong>
+                <span>Repositories</span>
+              </div>
+              <div class="gh-stat-sep" aria-hidden="true"></div>
+              <div class="gh-stat">
+                <strong id="ghFollowers" aria-label="Followers">—</strong>
+                <span>Followers</span>
+              </div>
+              <div class="gh-stat-sep" aria-hidden="true"></div>
+              <div class="gh-stat">
+                <strong id="ghFollowing" aria-label="Following">—</strong>
+                <span>Following</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="https://github.com/chinmayee2007" target="_blank" rel="noopener"
+           class="btn btn-dark gh-cta-btn">
+          <i class="fab fa-github" aria-hidden="true"></i> Explore My GitHub
+        </a>
+      </div>
+
+      <!-- Repo grid -->
+      <div class="gh-repos reveal delay-3" aria-label="Public repositories">
+        <div class="gh-repos-header">
+          <h4>Public Repositories</h4>
+          <span class="live-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            Live via GitHub API
+          </span>
+        </div>
+
+        <div class="repo-loading" id="repoLoading" aria-live="polite">
+          <div class="repo-spinner" aria-hidden="true"></div>
+          <p>Loading repositories…</p>
+        </div>
+
+        <div class="repo-error" id="repoError" style="display:none;" role="alert">
+          <i class="fas fa-circle-exclamation" aria-hidden="true"></i>
+          <p id="repoErrorMsg">Could not load repositories right now.</p>
+          <a href="https://github.com/chinmayee2007" target="_blank" rel="noopener"
+             class="btn btn-line" style="margin-top:16px;">
+            View on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="repo-empty" id="repoEmpty" style="display:none;" role="status">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <p>No public repositories yet. Push your first repo and it will appear here.</p>
+        </div>
+
+        <div class="repo-grid" id="repoGrid" style="display:none;"></div>
+
+        <div class="repo-view-all" id="repoViewAll" style="display:none;">
+          <a href="https://github.com/chinmayee2007?tab=repositories"
+             target="_blank" rel="noopener" class="btn btn-line">
+            View All Repositories <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section class="section section-alt" id="contact" aria-label="Contact">
+    <div class="container">
+      <div class="section-label reveal">Get In Touch</div>
+      <h2 class="sec-heading reveal delay-1">Let's<br><em>Connect.</em></h2>
+
+      <div class="contact-layout">
+
+        <!-- Left: info -->
+        <div class="contact-left reveal delay-1">
+          <p class="contact-intro">
+            I am always open to new learning opportunities, collaborations, and
+            conversations. Whether you have an internship opportunity, a project
+            idea, or simply want to connect — I would love to hear from you.
+          </p>
+
+          <div class="contact-links" role="list">
+            <a href="mailto:chinmayee20070@gmail.com" class="clink-row" role="listitem">
+              <div class="clink-ico" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+              <div class="clink-text">
+                <span class="clink-label">Email</span>
+                <span class="clink-val">chinmayee20070@gmail.com</span>
+              </div>
+              <i class="fas fa-arrow-right clink-arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://linkedin.com/in/chinmayee-h-096173387"
+               target="_blank" rel="noopener" class="clink-row" role="listitem">
+              <div class="clink-ico" aria-hidden="true"><i class="fab fa-linkedin-in"></i></div>
+              <div class="clink-text">
+                <span class="clink-label">LinkedIn</span>
+                <span class="clink-val">chinmayee-h-096173387</span>
+              </div>
+              <i class="fas fa-arrow-right clink-arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://github.com/chinmayee2007"
+               target="_blank" rel="noopener" class="clink-row" role="listitem">
+              <div class="clink-ico" aria-hidden="true"><i class="fab fa-github"></i></div>
+              <div class="clink-text">
+                <span class="clink-label">GitHub</span>
+                <span class="clink-val">github.com/chinmayee2007</span>
+              </div>
+              <i class="fas fa-arrow-right clink-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <!-- Mailto fallback CTA -->
+          <div class="contact-mailto-cta">
+            <p>Prefer email?</p>
+            <a href="mailto:chinmayee20070@gmail.com" class="btn btn-dark">
+              <i class="fas fa-envelope" aria-hidden="true"></i> Send Me an Email
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="contact-right reveal delay-2">
+          <div class="cf-header">
+            <h4>Send a Message</h4>
+            <p class="cf-subhead">Fill in the form below and I'll get back to you.</p>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="cf-group">
+              <label for="cf-name">Your Name</label>
+              <input type="text" id="cf-name" name="name"
+                     placeholder="e.g. Priya Kumar" required
+                     autocomplete="name" />
+            </div>
+            <div class="cf-group">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" name="email"
+                     placeholder="your@email.com" required
+                     autocomplete="email" />
+            </div>
+            <div class="cf-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5"
+                        placeholder="Write your message here…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark btn-full">
+              Send Message <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            </button>
+            <p class="cf-note">
+              <i class="fas fa-info-circle" aria-hidden="true"></i>
+              To enable real email delivery, connect this form to
+              <a href="https://formspree.io" target="_blank" rel="noopener">Formspree</a>
+              or <a href="https://www.emailjs.com" target="_blank" rel="noopener">EmailJS</a>.
+            </p>
+          </form>
+          <div class="cf-success" id="cfSuccess" style="display:none;" role="status">
+            <i class="fas fa-check-circle" aria-hidden="true"></i>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. I'll get back to you shortly.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">CHINMAYEE.</span>
+          <span class="footer-tagline">CS Engineering Student · Aspiring Developer</span>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/chinmayee2007"
+             target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github" aria-hidden="true"></i>
+          </a>
+          <a href="https://linkedin.com/in/chinmayee-h-096173387"
+             target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:chinmayee20070@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-rule" aria-hidden="true"></div>
+      <div class="footer-bottom">
+        <p>Designed &amp; Developed by <strong>Chinmayee H.</strong></p>
+        <p class="footer-copy">&copy; <span id="year"></span> All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Scroll back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
